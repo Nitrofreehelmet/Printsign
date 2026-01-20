@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/logo.jpg" type="">
+
+  <title>Printsign</title>
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+  <!-- nice select -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css"
+    integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ=="
+    crossorigin="anonymous" />
+
+  <!-- font awesome style (v4 - template asal) -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <!-- font awesome v6 (untuk icon fa-brands: tiktok/instagram/facebook) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+
+  <style>
+    /* optional: ayat kecil bawah tajuk */
+    .form_note {
+      margin-top: 8px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      line-height: 1.5;
+      opacity: .9;
+    }
+  </style>
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/Header.png" alt="">
+    </div>
+
+    <!-- header section starts -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <span>Printsign</span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav  mx-auto ">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Laman Utama</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Servis Kami</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">Tentang Kami</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="book.html">Hubungi Kami <span class="sr-only">(current)</span></a>
+              </li>
+            </ul>
+          </div>
+
+        </nav>
+      </div>
+    </header>
+    <!-- end header section -->
+  </div>
+
+  <!-- book section -->
+  <section class="book_section layout_padding">
+    <div class="container">
+      <div class="heading_container">
+        <h2>Maklumat Lanjut Printsign</h2>
+        <p class="form_note">
+          Tinggalkan nama dan nombor telefon. Team kami akan hubungi anda untuk beri harga, contoh design & cadangan terbaik.
+        </p>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form_container">
+
+            <!-- Google Form Submit (masuk Google Sheet) -->
+            <form
+              id="leadForm"
+              action="https://docs.google.com/forms/d/e/1FAIpQLSfTo67Y7F70mO_aLtNiHHN8Jp5RNQg_gZAthd9oPpr5uQBOPg/formResponse"
+              method="POST"
+              target="hidden_iframe"
+              onsubmit="return handleSubmit();"
+            >
+              <!-- Nama -->
+              <div>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="entry.939132591"
+                  placeholder="Nama Anda"
+                  required
+                />
+              </div>
+
+              <!-- Nombor Telefon -->
+              <div>
+                <input
+                  type="tel"
+                  class="form-control"
+                  name="entry.1183497388"
+                  placeholder="Nombor Telefon (WhatsApp)"
+                  required
+                />
+              </div>
+
+              <div class="btn_box">
+                <button type="submit">Minta Maklumat Lanjut</button>
+              </div>
+            </form>
+
+            <!-- HANYA 1 iframe (jangan duplicate) -->
+            <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+
+            <script>
+              let submitted = false;
+
+              function handleSubmit() {
+                submitted = true;
+
+                // Alert + reset (beri masa sikit untuk request POST berjalan)
+                setTimeout(() => {
+                  if (submitted) {
+                    alert("Terima kasih! Kami akan hubungi anda.");
+                    submitted = false;
+                    const f = document.getElementById("leadForm");
+                    if (f) f.reset();
+                  }
+                }, 800);
+
+                return true; // teruskan submit
+              }
+            </script>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- end book section -->
+
+  <!-- footer section -->
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>Hubungi Kami</h4>
+            <div class="contact_link_box">
+              <a href="">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>Call +60 11-6989 4987</span>
+              </a>
+              <a href="">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="" class="footer-logo">Printsign</a>
+            <p>
+              Printsign menyediakan perkhidmatan percetakan dan reka bentuk kreatif yang membantu menjadikan produk dan
+              jenama anda lebih menonjol, menarik serta berkualiti tinggi.
+            </p>
+            <div class="footer_social">
+              <a href=""><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+              <a href=""><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+              <a href=""><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 footer-col">
+          <h4>Waktu Operasi</h4>
+          <p>Setiap Hari</p>
+          <p>10.00 Am - 10.00 Pm</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+  <!-- footer section -->
+
+  <!-- jQery -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <!-- popper js -->
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.js"></script>
+  <!-- owl slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <!-- isotope js -->
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <!-- nice select -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <!-- custom js -->
+  <script src="js/custom.js"></script>
+
+</body>
+
+</html>
